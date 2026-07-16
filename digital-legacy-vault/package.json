@@ -1,0 +1,18 @@
+{
+  "name": "digital-legacy-vault",
+  "version": "1.0.0",
+  "description": "Blockchain-based digital legacy / crypto inheritance vault with guardian consensus, grace period, fallback timeout, and emergency pause.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.5"
+  }
+}
